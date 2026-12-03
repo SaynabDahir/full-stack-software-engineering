@@ -14,9 +14,8 @@ const member: CohortMember = {
     "Improve my programming skills",
     "Build useful software applications"
   ],
-  githubUrl: "https://github.com/YOUR-USERNAME"
-};
-
+  githubUrl: "https://github.com/SaynabDahir"
+  };
 function introduce(member: CohortMember): string {
   return `My name is ${member.name}, I am from ${member.location}, and my goals are to ${member.goals.join(", ")}.`;
 }
